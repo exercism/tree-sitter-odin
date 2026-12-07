@@ -7561,8 +7561,17 @@
                           "value": "="
                         },
                         {
-                          "type": "SYMBOL",
-                          "name": "expression"
+                          "type": "CHOICE",
+                          "members": [
+                            {
+                              "type": "SYMBOL",
+                              "name": "expression"
+                            },
+                            {
+                              "type": "SYMBOL",
+                              "name": "_procedure_type"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -7587,8 +7596,17 @@
                                 "value": "="
                               },
                               {
-                                "type": "SYMBOL",
-                                "name": "expression"
+                                "type": "CHOICE",
+                                "members": [
+                                  {
+                                    "type": "SYMBOL",
+                                    "name": "expression"
+                                  },
+                                  {
+                                    "type": "SYMBOL",
+                                    "name": "_procedure_type"
+                                  }
+                                ]
                               }
                             ]
                           }

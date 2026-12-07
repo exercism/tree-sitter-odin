@@ -1733,6 +1733,10 @@
           "named": true
         },
         {
+          "type": "procedure_type",
+          "named": true
+        },
+        {
           "type": "type",
           "named": true
         }

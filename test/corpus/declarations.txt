@@ -80,3 +80,40 @@ Build Tags
 
 (source_file
   (build_tag))
+
+====================
+Map literal with procedure values
+====================
+
+ops := map[string]Op {
+	"+" = proc(a, b: int) -> int {
+		return a + b
+	},
+}
+
+---
+
+(source_file
+  (variable_declaration
+    (identifier)
+    (map
+      (type
+        (identifier))
+      (type
+        (identifier))
+      (string
+        (string_content))
+      (procedure_type
+        (parameters
+          (parameter
+            (identifier)
+            (identifier)
+            (type
+              (identifier))))
+        (type
+          (identifier))
+        (block
+          (return_statement
+            (binary_expression
+              left: (identifier)
+              right: (identifier))))))))

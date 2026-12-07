@@ -901,7 +901,7 @@ module.exports = grammar({
       $.type,
       '{',
       optional(seq(
-        commaSep1(seq($.expression, '=', $.expression)),
+        commaSep1(seq($.expression, '=', choice($.expression, $._procedure_type))),
         optional(','),
       )),
       '}',
